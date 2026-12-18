@@ -1,0 +1,537 @@
+{
+  "title": "Magnetic Hill & Gravity Hills \u00b7 DEM Audit",
+  "sites": [
+    {
+      "id": "ladakh",
+      "name": "Ladakh Magnetic Hill (NH-1, Leh\u2013Kargil)",
+      "short": "Ladakh \u00b7 NH-1",
+      "country": "India",
+      "lat": 34.168,
+      "lon": 77.3522,
+      "bearing_deg": 296.0,
+      "road_span_m": 3716.4,
+      "horizon_dist_m": 4500.0,
+      "reported_claim": "Cars in neutral appear to roll uphill toward the magnetic signboard at ~10\u201320 km/h.",
+      "source": "Local Copernicus GLO-90 tile N34_00_E077_00 + OSRM NH-1 geometry",
+      "dem_source": "Copernicus GLO-90 local GeoTIFF",
+      "profile": [
+        {
+          "dist_m": 0.0,
+          "elev_m": 3356.52,
+          "kind": "road"
+        },
+        {
+          "dist_m": 429.1,
+          "elev_m": 3326.62,
+          "kind": "road"
+        },
+        {
+          "dist_m": 837.8,
+          "elev_m": 3300.47,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1274.0,
+          "elev_m": 3277.48,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1671.1,
+          "elev_m": 3242.08,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2108.7,
+          "elev_m": 3228.29,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2502.3,
+          "elev_m": 3201.95,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2902.8,
+          "elev_m": 3222.93,
+          "kind": "road"
+        },
+        {
+          "dist_m": 3303.5,
+          "elev_m": 3156.62,
+          "kind": "road"
+        },
+        {
+          "dist_m": 3716.4,
+          "elev_m": 3159.32,
+          "kind": "road"
+        },
+        {
+          "dist_m": 4466.4,
+          "elev_m": 3123.44,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 5216.4,
+          "elev_m": 3261.53,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 5966.4,
+          "elev_m": 3258.69,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 6716.4,
+          "elev_m": 3263.8,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 7466.4,
+          "elev_m": 3257.4,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 8216.4,
+          "elev_m": 3240.63,
+          "kind": "horizon"
+        }
+      ],
+      "road_start_m": 3356.52,
+      "road_end_m": 3159.32,
+      "measured_grade_pct": -5.29,
+      "measured_angle_deg": -3.03,
+      "horizon_angle_deg": -0.76,
+      "apparent_tilt_deg": -2.27,
+      "elev_uncertainty_m": 1.5
+    },
+    {
+      "id": "moncton",
+      "name": "Magnetic Hill, Moncton (New Brunswick)",
+      "short": "Moncton \u00b7 Canada",
+      "country": "Canada",
+      "lat": 46.1376,
+      "lon": -64.8886,
+      "bearing_deg": 140.4,
+      "road_span_m": 3181.5,
+      "horizon_dist_m": 2800.0,
+      "reported_claim": "Famous 1930s attraction where vehicles appear to coast backwards uphill.",
+      "source": "OSRM road polyline + Copernicus DEM 90m (Open-Meteo)",
+      "dem_source": "Copernicus DEM 90m (Open-Meteo)",
+      "profile": [
+        {
+          "dist_m": 0.0,
+          "elev_m": 85.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 357.3,
+          "elev_m": 80.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 717.6,
+          "elev_m": 90.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1106.2,
+          "elev_m": 120.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1475.4,
+          "elev_m": 121.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1861.4,
+          "elev_m": 124.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2322.7,
+          "elev_m": 95.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2537.9,
+          "elev_m": 83.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2914.3,
+          "elev_m": 68.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 3181.5,
+          "elev_m": 60.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 3648.2,
+          "elev_m": 55.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 4114.8,
+          "elev_m": 63.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 4581.5,
+          "elev_m": 57.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 5048.2,
+          "elev_m": 62.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 5514.8,
+          "elev_m": 64.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 5981.5,
+          "elev_m": 60.0,
+          "kind": "horizon"
+        }
+      ],
+      "road_start_m": 85.0,
+      "road_end_m": 60.0,
+      "measured_grade_pct": -0.65,
+      "measured_angle_deg": -0.37,
+      "horizon_angle_deg": -0.22,
+      "apparent_tilt_deg": -0.15,
+      "elev_uncertainty_m": 2.5
+    },
+    {
+      "id": "electric_brae",
+      "name": "Electric Brae (Croy Brae, Ayrshire)",
+      "short": "Electric Brae \u00b7 UK",
+      "country": "Scotland",
+      "lat": 55.4158,
+      "lon": -4.7125,
+      "bearing_deg": 65.2,
+      "road_span_m": 5345.5,
+      "horizon_dist_m": 2600.0,
+      "reported_claim": "Coastal road where a gentle sea-slope appears to run uphill toward inland hills.",
+      "source": "OSRM A719 polyline + Copernicus DEM 90m (Open-Meteo)",
+      "dem_source": "Copernicus DEM 90m (Open-Meteo)",
+      "profile": [
+        {
+          "dist_m": -0.0,
+          "elev_m": 134.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 499.6,
+          "elev_m": 135.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1139.5,
+          "elev_m": 97.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1776.8,
+          "elev_m": 64.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2359.4,
+          "elev_m": 70.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2935.4,
+          "elev_m": 79.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 3560.4,
+          "elev_m": 86.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 4079.6,
+          "elev_m": 57.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 4741.7,
+          "elev_m": 53.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 5345.5,
+          "elev_m": 77.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 5778.8,
+          "elev_m": 83.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 6212.1,
+          "elev_m": 82.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 6645.5,
+          "elev_m": 57.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 7078.8,
+          "elev_m": 50.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 7512.1,
+          "elev_m": 36.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 7945.5,
+          "elev_m": 29.0,
+          "kind": "horizon"
+        }
+      ],
+      "road_start_m": 134.0,
+      "road_end_m": 77.0,
+      "measured_grade_pct": -1.23,
+      "measured_angle_deg": -0.71,
+      "horizon_angle_deg": -0.48,
+      "apparent_tilt_deg": -0.23,
+      "elev_uncertainty_m": 2.5
+    },
+    {
+      "id": "spook_hill",
+      "name": "Spook Hill (Lake Wales, Florida)",
+      "short": "Spook Hill \u00b7 USA",
+      "country": "USA",
+      "lat": 27.9045,
+      "lon": -81.5842,
+      "bearing_deg": 185.6,
+      "road_span_m": 818.0,
+      "horizon_dist_m": 2000.0,
+      "reported_claim": "Cars stopped at the white line appear to roll backwards up North Wales Drive.",
+      "source": "OSRM road polyline + Copernicus DEM 90m (Open-Meteo)",
+      "dem_source": "Copernicus DEM 90m (Open-Meteo)",
+      "profile": [
+        {
+          "dist_m": 0.0,
+          "elev_m": 49.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 119.3,
+          "elev_m": 51.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 184.6,
+          "elev_m": 45.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 331.6,
+          "elev_m": 48.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 369.7,
+          "elev_m": 42.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 481.1,
+          "elev_m": 46.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 574.0,
+          "elev_m": 46.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 649.2,
+          "elev_m": 45.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 747.9,
+          "elev_m": 45.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 818.0,
+          "elev_m": 45.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1151.3,
+          "elev_m": 42.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 1484.6,
+          "elev_m": 43.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 1818.0,
+          "elev_m": 41.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 2151.3,
+          "elev_m": 37.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 2484.6,
+          "elev_m": 42.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 2818.0,
+          "elev_m": 35.0,
+          "kind": "horizon"
+        }
+      ],
+      "road_start_m": 49.0,
+      "road_end_m": 45.0,
+      "measured_grade_pct": -0.51,
+      "measured_angle_deg": -0.29,
+      "horizon_angle_deg": -0.16,
+      "apparent_tilt_deg": -0.13,
+      "elev_uncertainty_m": 2.5
+    },
+    {
+      "id": "aragats",
+      "name": "Mount Aragats Gravity Hill (Byurakan)",
+      "short": "Mt Aragats \u00b7 Armenia",
+      "country": "Armenia",
+      "lat": 40.431,
+      "lon": 44.2372,
+      "bearing_deg": 161.5,
+      "road_span_m": 1402.4,
+      "horizon_dist_m": 4000.0,
+      "reported_claim": "Water and cars appear to roll uphill against the flank of Mount Aragats.",
+      "source": "OSRM road polyline + Copernicus DEM 90m (Open-Meteo)",
+      "dem_source": "Copernicus DEM 90m (Open-Meteo)",
+      "profile": [
+        {
+          "dist_m": 0.0,
+          "elev_m": 2723.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 173.4,
+          "elev_m": 2709.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 345.4,
+          "elev_m": 2698.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 550.7,
+          "elev_m": 2685.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 623.5,
+          "elev_m": 2678.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 878.3,
+          "elev_m": 2659.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 952.6,
+          "elev_m": 2666.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1183.1,
+          "elev_m": 2646.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1299.2,
+          "elev_m": 2630.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 1402.4,
+          "elev_m": 2624.0,
+          "kind": "road"
+        },
+        {
+          "dist_m": 2069.0,
+          "elev_m": 2524.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 2735.7,
+          "elev_m": 2446.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 3402.4,
+          "elev_m": 2368.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 4069.0,
+          "elev_m": 2268.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 4735.7,
+          "elev_m": 2192.0,
+          "kind": "horizon"
+        },
+        {
+          "dist_m": 5402.4,
+          "elev_m": 2129.0,
+          "kind": "horizon"
+        }
+      ],
+      "road_start_m": 2723.0,
+      "road_end_m": 2624.0,
+      "measured_grade_pct": -6.81,
+      "measured_angle_deg": -3.89,
+      "horizon_angle_deg": -5.49,
+      "apparent_tilt_deg": 1.6,
+      "elev_uncertainty_m": 2.5
+    }
+  ],
+  "sources": [
+    {
+      "id": "copernicus_dem",
+      "label": "Copernicus DEM GLO-90 (ESA / Sinergise)",
+      "detail": "Local GeoTIFF N34_00_E077_00 for Ladakh; Open-Meteo Elevation API along OSRM-snapped road polylines."
+    },
+    {
+      "id": "proffitt_bressan",
+      "label": "Proffitt, Creem & Joreskog (Psych. Sci.) / Bressan et al. (2003)",
+      "detail": "Occluded-horizon optical illusion: a gentle downhill road framed against a rising or steeper ridge looks uphill."
+    },
+    {
+      "id": "rolling_res",
+      "label": "SAE Passenger Tyre Rolling Resistance",
+      "detail": "Asphalt C_rr = 0.010\u20130.015 (minimum ~1.0%\u20131.5% downhill slope required for neutral roll)."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+id,name,country,span_m,start_m,end_m,true_grade_pct,true_angle_deg,rolls_in_neutral,speed_200m_kmh,hypothetical_mag_kn
+ladakh,Ladakh · NH-1,India,3716.4,3356.52,3159.32,-5.29,-3.03,yes,44.7,1.05
+moncton,Moncton · Canada,Canada,3181.5,85,60,-0.65,-0.37,no_below_crr,0.0,0.44
+electric_brae,Electric Brae · UK,Scotland,5345.5,134,77,-1.23,-0.70,yes,3.8,0.44
+spook_hill,Spook Hill · USA,USA,818,49,45,-0.51,-0.29,no_below_crr,0.0,0.44
+aragats,Mt Aragats · Armenia,Armenia,1402.4,2723,2624,-6.81,-3.90,yes,52.3,1.29

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnetic Hill &amp; Gravity Hills · Copernicus DEM Audit</title>
+<meta name="description" content="Copernicus DEM elevation transects, occluded-horizon geometry, and neutral-gear rolling physics across Ladakh's Magnetic Hill and four global gravity hills.">
+<link rel="canonical" href="https://sanh2o.github.io/magnetic-hill-ladakh-dem/">
+<meta property="og:title" content="Magnetic Hill & Gravity Hills · Copernicus DEM Audit">
+<meta property="og:description" content="Testing Ladakh NH-1 Magnetic Hill and four global gravity hills against Copernicus DEM elevation profiles and rolling-resistance physics.">
+<meta property="og:image" content="https://sanh2o.github.io/magnetic-hill-ladakh-dem/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">Open audit · geodesy &amp; physics · Ladakh &amp; global</div>
+    <h1>Do cars really roll uphill at Ladakh's Magnetic Hill?</h1>
+    <p class="thesis">Along NH-1 west of Leh—and at famous "gravity hills" in Canada, Scotland, Florida, and Armenia—a car left in neutral accelerates forward while appearing to climb a hill. We snapped all five roads to OpenStreetMap polylines, sampled <b>Copernicus 90 m DEM</b> elevations, and integrated tyre rolling resistance and drag.</p>
+    <div class="callout">Every single site slopes measurably <b>downhill</b> in the direction of rolling. Explore the DEM profiles or test headwinds, tyre friction, and hypothetical magnetic forces in the <a href="calculator.html">calculator</a>.</div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Measured Copernicus DEM road slope</h3>
+        <p class="small">Downhill grade along the snapped OSRM highway segment (tyre friction threshold ≈ 1.2%).</p>
+        <div id="grade-chart"></div>
+      </div>
+      <div class="card">
+        <h3>Neutral-gear coast speed at 200 m</h3>
+        <p class="small">Integrated from true gravity component minus asphalt rolling resistance and altitude air drag.</p>
+        <div id="speed-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Five gravity hills, snapped to DEM</h2>
+    <div id="cards" class="grid g3"></div>
+  </section>
+
+  <section>
+    <h2>What the DEM shows</h2>
+    <div id="findings" class="grid g3"></div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>
